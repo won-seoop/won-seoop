@@ -1,5 +1,13 @@
 # Won Hyeon Seop
+Software Engineer
 
+## SKil
+- Java
+- Spring Framwork
+- AWS
+- Grafana
+- Docker
+- Kubernetes
 
 
 ## Open source
