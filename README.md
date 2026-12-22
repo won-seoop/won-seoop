@@ -4,6 +4,8 @@ Software Engineer in ?
 ## Skills
 - Java
 - Spring Framwork
+- Redis
+- PostgreSQL
 - AWS
 - Grafana
 - Docker
