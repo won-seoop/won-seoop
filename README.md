@@ -1,5 +1,5 @@
 # Won Hyeon Seop
-Software Engineer
+Software Engineer in ?
 
 ## Skills
 - Java
