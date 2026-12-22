@@ -1,7 +1,7 @@
 # Won Hyeon Seop
 Software Engineer
 
-## SKil
+## SKills
 - Java
 - Spring Framwork
 - AWS
