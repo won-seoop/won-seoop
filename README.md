@@ -12,7 +12,7 @@ Software Engineer in ?
 - Kubernetes
 
 
-## Open source
+## Open-source contributions
 
 - **[Spring Batch](https://github.com/spring-projects/spring-batch/pull/5409)** — Moved asynchronous processing APIs to `spring-batch-core` and contributed to the [official releases](https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0).
 - **[Spring Boot](https://github.com/spring-projects/spring-boot/pull/50482)** — Clarified Java 25 requirements for the AOT cache and updated the `Dockerfile` example.
