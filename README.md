@@ -1,15 +1,15 @@
 # Won Hyeon Seop
 
-I love how data flows between the UI and the server.
 
-### Open Source
 
-- Spring Batch — 비동기 처리 API Core 모듈 이전 및 공식 릴리즈 기여
-- Spring Boot — Java 25 AOT Cache 및 Dockerfile 문서 개선
-- Spring Cloud — Gateway, Config, Stream, Commons PR 13건 머지
-- Spring Data Redis — Redis INFO 파싱 오류 개선 공동 기여
-- Spring Kafka — Kafka Listener 생명주기 문서 개선
-- CrateDB — information_schema 메타데이터 컬럼 추가
-- Harvard Dataverse — 데이터셋 삭제 API 응답 오류 수정
-- Strimzi — Kafka OAuth 인증 문서 개선
-- Anomalib — 이상 탐지 프레임워크 데이터 로더 오류 수정
+## Open source
+
+- **[Spring Batch](https://github.com/spring-projects/spring-batch/pull/5409)** — Moved asynchronous processing APIs to `spring-batch-core` and contributed to the [official releases](https://github.com/spring-projects/spring-batch/releases/tag/v6.1.0).
+- **[Spring Boot](https://github.com/spring-projects/spring-boot/pull/50482)** — Clarified Java 25 requirements for the AOT cache and updated the `Dockerfile` example.
+- **[Spring Cloud](https://github.com/search?q=org%3Aspring-cloud+author%3Awon-seoop+is%3Apr+is%3Amerged&type=pullrequests)** — Contributed 13 merged documentation PRs across `Gateway`, `Config`, `Stream`, and `Commons`.
+- **[Spring Data Redis](https://github.com/spring-projects/spring-data-redis/pull/3382)** — Contributed to a fix for parsing Redis `INFO` responses containing escape sequences.
+- **[Spring Kafka](https://github.com/spring-projects/spring-kafka/pull/4499)** — Improved documentation on Kafka listener lifecycle and `autoStartup` behavior.
+- **[CrateDB](https://github.com/crate/crate/pull/19451)** — Added the `catalog_name` column to `information_schema.schemata` for PostgreSQL compatibility.
+- **[Harvard Dataverse](https://github.com/IQSS/dataverse/pull/12402)** — Fixed incorrect API responses when deleting datasets using persistent identifiers.
+- **[Strimzi](https://github.com/strimzi/strimzi-kafka-operator/pull/12776)** — Clarified OAuth token issuer validation behavior in Kafka authentication.
+- **[Anomalib](https://github.com/open-edge-platform/anomalib/pull/3659)** — Fixed `pandas 3.x` compatibility issues in anomaly detection dataset loaders.
